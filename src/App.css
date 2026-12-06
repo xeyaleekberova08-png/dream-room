@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #fff7fa;
+  color: #76566a;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* MAIN CONTAINER */
+
+.game-container {
+  min-height: 100vh;
+  padding: 25px 5%;
+}
+
+/* HEADER */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 18px 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #e8cbd733;
+  margin-bottom: 35px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #d77da7;
+}
+
+.logo span {
+  margin-right: 7px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.coin-box {
+  background: #fff1c9;
+  padding: 11px 17px;
+  border-radius: 12px;
+  font-weight: 800;
+  color: #a47a30;
+}
+
+.save-btn,
+.load-btn,
+.reset-btn {
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.save-btn {
+  background: #e9b2ce;
+  color: white;
+}
+
+.load-btn {
+  background: #e8dcfa;
+  color: #8866a9;
+}
+
+.reset-btn {
+  background: #ffe7e7;
+  color: #c47b8c;
+}
+
+.top-actions button:hover,
+.furniture-card button:hover {
+  transform: translateY(-3px);
+}
+
+/* MAIN LAYOUT */
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.room-section,
+.shop-section {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 5px 20px #e8cbd733;
+}
+
+/* ROOM HEADING */
+
+.room-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 10px;
+}
+
+.room-heading h1 {
+  font-size: 24px;
+  color: #bb7298;
+}
+
+.room-heading p {
+  margin-top: 7px;
+  color: #b99baa;
+}
+
+.level {
+  background: #fff0c9;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* 3D ROOM */
+
+.room {
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  position: relative;
+  overflow: hidden;
+  background: #c9cdf0;
+  border-radius: 22px;
+}
+
+.room canvas {
+  touch-action: none;
+}
+
+/* SELECTED ITEM */
+
+.selected-panel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.selected-panel span {
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.selected-panel button {
+  background: #ffeaf2;
+  color: #b66e92;
+  padding: 9px 13px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* ROOM TIP */
+
+.room-tip {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #b99baa;
+}
+
+/* SHOP */
+
+.shop-section h2 {
+  color: #bb7298;
+  font-size: 23px;
+}
+
+.shop-description {
+  margin: 9px 0 20px;
+  color: #b99baa;
+  font-size: 14px;
+}
+
+/* SHOP TABS */
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff2f6;
+  color: #b77b98;
+  font-weight: 700;
+}
+
+.tabs button.active {
+  background: #e9b2ce;
+  color: white;
+}
+
+/* FURNITURE GRID */
+
+.furniture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.furniture-card {
+  text-align: center;
+  padding: 15px 8px;
+  border: 1px solid #f4e2eb;
+  border-radius: 15px;
+  background: #fffafd;
+  transition: 0.2s;
+}
+
+.furniture-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px #e8cbd755;
+}
+
+.furniture-emoji {
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.item-emoji {
+  font-size: 42px;
+  line-height: 1;
+}
+
+.furniture-card h3 {
+  font-size: 14px;
+  color: #946a81;
+}
+
+.furniture-card p {
+  margin: 8px 0;
+  color: #b78b46;
+  font-weight: 700;
+}
+
+.furniture-card button {
+  width: 100%;
+  padding: 9px;
+  border-radius: 9px;
+  background: #e9b2ce;
+  color: white;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+/* COLOR SECTION */
+
+.color-section {
+  margin-top: 25px;
+  border-top: 1px solid #f4e2eb;
+  padding-top: 20px;
+}
+
+.color-section h3 {
+  font-size: 15px;
+  margin: 12px 0;
+}
+
+.color-options {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.color-options button {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #eee;
+  transition: 0.2s;
+}
+
+.color-options button.color-active {
+  outline: 3px solid #d77da7;
+  outline-offset: 3px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  color: #c18ca7;
+  font-weight: 700;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .game-container {
+    padding: 12px;
+  }
+
+  .topbar {
+    padding: 15px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .room-section,
+  .shop-section {
+    padding: 16px;
+  }
+
+  .room-heading h1 {
+    font-size: 18px;
+  }
+
+  .level {
+    font-size: 12px;
+  }
+}
